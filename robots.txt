@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://heyianc.github.io/isapanga/sitemap.xml
